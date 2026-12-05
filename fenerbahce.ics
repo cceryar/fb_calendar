@@ -174,14 +174,9 @@ UID:espn-401888234@fenerbahce-calendar
 DTSTAMP:20260901T000000Z
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
-SUMMARY:⚽ Istanbul Basaksehir – Fenerbahçe
+SUMMARY:⚽ Istanbul Basaksehir – Fenerbahçe (2:2)
 DESCRIPTION:2026-27 Turkish Super Lig\nSource: ESPN
 LOCATION:Basaksehir Fatih Terim Stadium
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Match soon
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401915281@fenerbahce-calendar
